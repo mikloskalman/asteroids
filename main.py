@@ -55,6 +55,12 @@ def main():
                 print("Game over!")
                 sys.exit()
 
+            for shot_item in shots:
+                if shot_item.collides_with(item):
+                    log_event("asteroid_shot")
+                    shot_item.kill()
+                    item.split ()    
+
         for item in drawable:
             item.draw(screen)
 
